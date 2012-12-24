@@ -1,1 +1,1 @@
-(https://github.com/DanRathbun/sketchup-vistools/wiki/README)
+[README](https://github.com/DanRathbun/sketchup-vistools/wiki/README)
