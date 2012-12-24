@@ -1,1 +1,1 @@
-<embed type="text/plain" src="README.md"/>
+[README.md]
