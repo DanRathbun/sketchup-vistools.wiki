@@ -1,5 +1,8 @@
 # SketchUp VisTools Plugin
 
+## OBSOLETE v1.3.4 can be found at SketchUcation Forum
+ [http://sketchucation.com/forums/viewtopic.php?f=323&t=49662](http://sketchucation.com/forums/viewtopic.php?f=323&t=49662)
+
 ## Description
 
 SketchUp VisTools provides a few useful tools to help you in working with layers and entities within your models. The tools are as follows:
